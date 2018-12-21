@@ -26,7 +26,6 @@ Nous pouvons trouver sur ce repository :
 * des outils de type préprocesseurs permettant, si c'est possible, d'utiliser des bases de données de connaissances communes à AIML et RiveScript
 
 Des ressources utiles sur la question :
-
 * https://github.com/aifr/rivescriptfr
 * http://crriam.over-blog.com/
 * http://www.rivescript.com/aiml
@@ -37,7 +36,6 @@ Des ressources utiles sur la question :
 * http://patrice.dargenton.free.fr/ia/alice/alicechatbot.html
 
 ##  « Cerveaux » existants en français
-
 * RiveScript : http://crriam.over-blog.com/categorie-12533619.html et http://crriam.over-blog.com/article-telechargement-rivscript-fr-116393103.html (exemples sur http://tungstene.free.fr/rivescript/eg/)
 * AIML http://aitools.org/Free_AIML_sets#French_AIML ou http://www.alicebot.org/downloads/sets.html (semblent assez anciens et perfectibles)
 
