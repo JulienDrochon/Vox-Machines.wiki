@@ -2,7 +2,7 @@
 ### About
 http://ability.nyu.edu/p5.js-speech/
 
-### p5.Speech
+### p5.Speech reference
 **p5.Speech**
 *constructor*
 
