@@ -1,4 +1,20 @@
 # Rivescript en français
+## Rivescript : build brain for chatbot
+RiveScript is a simple scripting language for chatbots with a friendly, easy to learn syntax.
+Create your own chatbot in Go, Java, JavaScript, Perl or Python.
+
+RiveScript has a handful of simple rules that can be combined in powerful ways to build an impressive chatbot personality. Write triggers in a simplified regular expression format to match complex sets of word patterns in one go. 
+
+https://www.rivescript.com/docs/tutorial
+
+### FR
+RiveScript (Artificial Intelligence Scripting Language) est un langage pour écrire des robots de discussion.
+
+RiveScript est aussi adapté pour la langue française.
+Voir : <a href="https://github.com/aifr/rivescriptfr">https://github.com/aifr</a>
+
+
+
 
 Une documentation complète, ainsi que des cerveaux Rivescript en français existent sur ce repository : [https://github.com/aifr/aifr-docs](https://github.com/aifr/aifr-docs)
 
@@ -11,18 +27,19 @@ Nous pouvons trouver sur ce repository :
 
 Des ressources utiles sur la question :
 
-*     http://crriam.over-blog.com/
-*     http://www.rivescript.com/aiml
-*     http://www.lisa-project.net/
-*     http://www.chatbots.org/
-*     http://www.multimedialab.be/cours/langages/aiml.htm
-*     http://aitools.org/Free_AIML_sets
-*     http://patrice.dargenton.free.fr/ia/alice/alicechatbot.html
+* https://github.com/aifr/rivescriptfr
+* http://crriam.over-blog.com/
+* http://www.rivescript.com/aiml
+* http://www.lisa-project.net/
+* http://www.chatbots.org/
+* http://www.multimedialab.be/cours/langages/aiml.htm
+* http://aitools.org/Free_AIML_sets
+* http://patrice.dargenton.free.fr/ia/alice/alicechatbot.html
 
 ##  « Cerveaux » existants en français
 
-*         RiveScript : http://crriam.over-blog.com/categorie-12533619.html et http://crriam.over-blog.com/article-telechargement-rivscript-fr-116393103.html (exemples sur http://tungstene.free.fr/rivescript/eg/)
-*         AIML http://aitools.org/Free_AIML_sets#French_AIML ou http://www.alicebot.org/downloads/sets.html (semblent assez anciens et perfectibles)
+* RiveScript : http://crriam.over-blog.com/categorie-12533619.html et http://crriam.over-blog.com/article-telechargement-rivscript-fr-116393103.html (exemples sur http://tungstene.free.fr/rivescript/eg/)
+* AIML http://aitools.org/Free_AIML_sets#French_AIML ou http://www.alicebot.org/downloads/sets.html (semblent assez anciens et perfectibles)
 
 ## Forums
 
@@ -34,11 +51,15 @@ Des ressources utiles sur la question :
     RiveScript a une syntaxe épurée, en revanche AIML est très verbeux (basé sur XML). Par exemple, ce code AIML :
 
 `<category>`
+
  `<pattern>BONJOUR</pattern>`
+
   `<template>salut</template>`
+
 `</category>`
 
 se traduira ainsi en RiveScript :
 
 `+ bonjour`
+
 `- salut toi`
