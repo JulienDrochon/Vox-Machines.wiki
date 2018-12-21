@@ -41,8 +41,8 @@ Des ressources utiles sur la question :
 
 ## Forums
 
-        http://www.commentcamarche.net/forum/affich-5680507-editeur-aiml
-        http://www.vincentabry.com/alice-chatterbot-et-aiml-de-richard-wallace-404
+* http://www.commentcamarche.net/forum/affich-5680507-editeur-aiml
+* http://www.vincentabry.com/alice-chatterbot-et-aiml-de-richard-wallace-404
 
 ## Avantages de Rivescript
 
