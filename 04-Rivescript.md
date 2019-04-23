@@ -35,6 +35,11 @@ Des ressources utiles sur la question :
 * http://aitools.org/Free_AIML_sets
 * http://patrice.dargenton.free.fr/ia/alice/alicechatbot.html
 
+## Tutoriels
+
+* https://www.youtube.com/watch?v=wf8w1BJb9Xc
+
+
 ##  « Cerveaux » existants en français
 * RiveScript : http://crriam.over-blog.com/categorie-12533619.html et http://crriam.over-blog.com/article-telechargement-rivscript-fr-116393103.html (exemples sur http://tungstene.free.fr/rivescript/eg/)
 * AIML http://aitools.org/Free_AIML_sets#French_AIML ou http://www.alicebot.org/downloads/sets.html (semblent assez anciens et perfectibles)
