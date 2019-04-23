@@ -35,9 +35,11 @@ Des ressources utiles sur la question :
 * http://aitools.org/Free_AIML_sets
 * http://patrice.dargenton.free.fr/ia/alice/alicechatbot.html
 
-## Tutoriels
+## Tutoriels - commencer avec Rivescript
 
+* https://medium.com/@awesammcoder/javascript-tutorial-simple-chatai-using-rivescript-js-4f0291e298f1
 * https://www.youtube.com/watch?v=wf8w1BJb9Xc
+
 
 
 ##  « Cerveaux » existants en français
